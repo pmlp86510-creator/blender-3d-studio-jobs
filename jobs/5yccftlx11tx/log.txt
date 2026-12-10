@@ -1,0 +1,66 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/zsyvqoweecpv/out/model.blend"
+Info: Total files 0 | Changed 0 | Failed 0
+20:14:56 | INFO: Starting glTF 2.0 export
+20:14:56 | INFO: Extracting primitive: Sphere.001
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.042
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.043
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.044
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.045
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.046
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.047
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.048
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.049
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.050
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Curva da boca
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Curva da boca.001
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.051
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.052
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.053
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.054
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.055
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.056
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.057
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.058
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.059
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.060
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.061
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Sphere.062
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Extracting primitive: Plane
+20:14:56 | INFO: Primitives created: 1
+20:14:56 | INFO: Finished glTF 2.0 export in 0.1379377841949463 s
+Writing to jobs/5yccftlx11tx/out/model.obj
+CACHORRO 3D APRIMORADO criado: anatomia integrada, rosto expressivo e acabamento.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... 'jobs/5yccftlx11tx/out/model.fbx'
+export finished in 0.7896 sec.
+OBJ export of 'model.obj' took 148.11 ms
+
+Blender quit
