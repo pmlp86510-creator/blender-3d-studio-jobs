@@ -1,0 +1,125 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/xc22lx4i6np6/out/model.blend"
+Info: Total files 10 | Changed 5 | Failed 0
+21:24:14 | INFO: Starting glTF 2.0 export
+21:24:14 | INFO: Extracting primitive: Deck simétrico com kicktails
+21:24:14 | INFO: Primitives created: 3
+21:24:14 | INFO: Extracting primitive: Filete de madeira do deck
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cube
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.030
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.010
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.031
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.032
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.033
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.034
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.011
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.012
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.013
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.014
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.035
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.036
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.037
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Torus.008
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.038
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.039
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Torus.009
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.040
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.041
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.042
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Torus.010
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.043
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.044
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Torus.011
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cube.003
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.045
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.015
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.046
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.047
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.048
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.049
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.016
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.017
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.018
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Sphere.019
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.050
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.051
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.052
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Torus.012
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.053
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.054
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Torus.013
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.055
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.056
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.057
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Torus.014
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.058
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Cylinder.059
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Extracting primitive: Torus.015
+21:24:14 | INFO: Primitives created: 1
+21:24:14 | INFO: Finished glTF 2.0 export in 0.17268800735473633 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/fh3mrw73h16c/out/model.obj
+Packed image found:'02_lixa_preta.png'. Unpack and place the image in the same directory as the .MTL file.
+Packed image found:'01_madeira_laminada.png'. Unpack and place the image in the same directory as the .MTL file.
+Packed image found:'05_arte_inferior.png'. Unpack and place the image in the same directory as the .MTL file.
+Packed image found:'04_metal_escovado.png'. Unpack and place the image in the same directory as the .MTL file.
+Packed image found:'03_poliuretano_vermelho.png'. Unpack and place the image in the same directory as the .MTL file.
+Skate corrigido criado com shape simetrico, 4 rodas alinhadas, trucks e 5 texturas.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/fh3mrw73h16c/out/model.fbx'
+export finished in 0.2600 sec.
+OBJ export of 'model.obj' took 25.23 ms
+
+Blender quit
