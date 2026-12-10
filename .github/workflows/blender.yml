@@ -34,7 +34,6 @@ jobs:
           if [ -z "$M" ] && [ -n "$S" ] && [ -f jobs/$S/out/model.blend ]; then M=jobs/$S/out/model.blend; fi
           timeout 900 blender/blender -b --factory-startup -P runner.py -- "$J" "$J/script.py" "$M" > $J/log.txt 2>&1 || true
           tail -c 20000 $J/log.txt > $J/log.tmp && mv $J/log.tmp $J/log.txt
-          rm -f $J/out/model.mtl
           [ -f $J/result.json ] || echo '{"ok": false, "error": "O Blender não terminou.", "objects": [], "files": []}' > $J/result.json
       - name: Salvar resultado
         run: |
