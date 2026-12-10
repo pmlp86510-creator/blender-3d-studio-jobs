@@ -1,0 +1,134 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/64dfc2il4pha/out/model.blend"
+Info: Total files 0 | Changed 0 | Failed 0
+20:30:31 | INFO: Starting glTF 2.0 export
+20:30:31 | INFO: Extracting primitive: Sphere
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.011
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.015
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.035
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.038
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.039
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.068
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.069
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.070
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.071
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.072
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.073
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.074
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.075
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.076
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Linha da boca.002
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.077
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Linha da boca.003
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.078
+20:30:31 | INFO: Primitives created: 1
+20:30:31 | INFO: Extracting primitive: Sphere.079
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Bigode.008
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Bigode.009
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Bigode.010
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Bigode.011
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Bigode.012
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Bigode.013
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Bigode.014
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Bigode.015
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.080
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.081
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.082
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.083
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.084
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.085
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.086
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.087
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.088
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.089
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.090
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.091
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.092
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.093
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.094
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.095
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.096
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.097
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.098
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.099
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.100
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.101
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.102
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.103
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.104
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.105
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.106
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.107
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.108
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Sphere.109
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Extracting primitive: Cauda longa.001
+20:30:32 | INFO: Primitives created: 1
+20:30:32 | INFO: Finished glTF 2.0 export in 0.33646321296691895 s
+Writing to jobs/02og1pesvtad/out/model.obj
+Rato 3D criado: corpo orgânico, quatro patas, orelhas rosadas, olhos, focinho, dentes, bigodes e cauda.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... 'jobs/02og1pesvtad/out/model.fbx'
+export finished in 1.4262 sec.
+OBJ export of 'model.obj' took 275.50 ms
+
+Blender quit
