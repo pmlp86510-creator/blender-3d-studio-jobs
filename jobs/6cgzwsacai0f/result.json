@@ -1,0 +1,1 @@
+{"ok": true, "error": null, "objects": [{"name": "Corpo", "type": "MESH"}, {"name": "Sem textura", "type": "MESH"}], "frames": [1, 250], "files": ["model.blend", "model.glb", "model.fbx", "model.obj", "model.mtl", "textures/teste.png"]}
