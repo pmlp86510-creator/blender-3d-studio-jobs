@@ -1,0 +1,155 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/aadvidk63jjg/out/model.blend"
+Info: Total files 0 | Changed 0 | Failed 0
+18:02:05 | INFO: Starting glTF 2.0 export
+18:02:05 | INFO: Extracting primitive: Sphere
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.001
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.002
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.003
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.004
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.005
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.006
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.007
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.008
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.009
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.010
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.011
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.012
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.013
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sobrancelha.002
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.014
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.015
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.016
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.017
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sobrancelha.003
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sorriso.001
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.018
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.019
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.020
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.021
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.022
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.023
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.024
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.025
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.026
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.027
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.028
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.029
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.030
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.031
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.032
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.033
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.034
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.035
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.036
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.037
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.038
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.039
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.040
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.041
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.042
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.043
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.044
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.045
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.046
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.047
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.048
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.049
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.050
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.051
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.052
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.053
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.054
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.055
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.056
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.057
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.058
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.059
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.060
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.061
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Cauda.001
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.062
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.063
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.064
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Extracting primitive: Sphere.065
+18:02:05 | INFO: Primitives created: 1
+18:02:05 | INFO: Finished glTF 2.0 export in 0.1657414436340332 s
+Writing to jobs/s7q7ngcw5huy/out/model.obj
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... 'jobs/s7q7ngcw5huy/out/model.fbx'
+export finished in 0.1785 sec.
+OBJ export of 'model.obj' took 30.70 ms
+
+Blender quit
