@@ -1,0 +1,19 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+20:06:43 | INFO: Starting glTF 2.0 export
+20:06:43 | WARNING: Mesh Mesh is not valid, and may be exported wrongly
+20:06:43 | INFO: Extracting primitive: Mesh
+20:06:43 | INFO: Primitives created: 3
+20:06:43 | INFO: Finished glTF 2.0 export in 0.0633840560913086 s
+Writing to jobs/y4luvhrre522/out/model.obj
+CACHORRO 3D CRIADO - malha organica, materiais, rig e caminhada.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... 'jobs/y4luvhrre522/out/model.fbx'
+(bpy.data.armatures['Esqueleto_Cachorro'], 'POSE')
+export finished in 0.0871 sec.
+OBJ export of 'model.obj' took 10.12 ms
+
+Blender quit
