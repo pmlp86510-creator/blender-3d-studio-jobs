@@ -1,0 +1,72 @@
+# Blender 4.2.3 LTS MTL File: 'model.blend'
+# www.blender.org
+
+newmtl Aco_escuro
+Ns 518.400024
+Ka 0.860000 0.860000 0.860000
+Kd 0.055000 0.065000 0.075000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+
+newmtl Borracha_das_buchas
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Kd 0.090000 0.075000 0.065000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Grafismo_inferior_-_vermelho_preto_branco
+Ns 230.400024
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../../../../../../../../05_arte_inferior.png
+
+newmtl Lixa_preta_-_face_superior
+Ns 14.400002
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../../../../../../../../02_lixa_preta.png
+
+newmtl Madeira_laminada_-_borda
+Ns 435.599945
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../../../../../../../../01_madeira_laminada.png
+
+newmtl Metal_escovado_-_trucks_e_rolamentos
+Ns 562.500000
+Ka 0.820000 0.820000 0.820000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ../../../../../../../../04_metal_escovado.png
+
+newmtl Poliuretano_vermelho_-_rodas
+Ns 504.100067
+Ka 0.040000 0.040000 0.040000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ../../../../../../../../03_poliuretano_vermelho.png
