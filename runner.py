@@ -1,10 +1,13 @@
 # Executado DENTRO do Blender: blender -b -P runner.py -- <job_dir> <script> <model_or_empty>
-import bpy, sys, os, json, traceback
+import bpy, sys, os, json, traceback, shutil
 argv = sys.argv[sys.argv.index("--") + 1:]
-job_dir, script_path, model_path = argv[0], argv[1], (argv[2] if len(argv) > 2 else "")
+job_dir, script_path, model_path = os.path.abspath(argv[0]), os.path.abspath(argv[1]), (os.path.abspath(argv[2]) if len(argv) > 2 and argv[2] else "")
 out = os.path.join(job_dir, "out")
 os.makedirs(out, exist_ok=True)
 result = {"ok": True, "error": None, "objects": [], "frames": [1, 1], "files": []}
+texture_dir = os.path.join(job_dir, "textures")
+os.makedirs(texture_dir, exist_ok=True)
+textures = {name: os.path.join(texture_dir, name) for name in sorted(os.listdir(texture_dir)) if os.path.isfile(os.path.join(texture_dir, name))}
 
 def import_model(p):
     ext = os.path.splitext(p)[1].lower()
@@ -22,7 +25,7 @@ try:
         import_model(model_path)
     if script_path and os.path.getsize(script_path) > 0:
         code = open(script_path, encoding="utf-8").read()
-        exec(compile(code, "seu_script.py", "exec"), {"__name__": "__main__", "bpy": bpy})
+        exec(compile(code, "seu_script.py", "exec"), {"__name__": "__main__", "bpy": bpy, "TEXTURE_DIR": texture_dir, "TEXTURES": textures})
 except Exception:
     result["ok"] = False
     result["error"] = traceback.format_exc()
@@ -31,17 +34,44 @@ try:
     sc = bpy.context.scene
     result["frames"] = [sc.frame_start, sc.frame_end]
     result["objects"] = [{"name": o.name, "type": o.type} for o in sc.objects]
+    # Put used images beside OBJ/MTL and pack them into BLEND for future revisions.
+    for image in bpy.data.images:
+        if image.source != "FILE" or not image.has_data:
+            continue
+        try:
+            destination = os.path.join(out, "textures")
+            os.makedirs(destination, exist_ok=True)
+            name = os.path.basename(bpy.path.abspath(image.filepath)) or image.name
+            # Different datablocks may use the same filename; never overwrite them.
+            target = os.path.join(destination, name)
+            count = 1
+            while os.path.exists(target):
+                stem, ext = os.path.splitext(name)
+                target = os.path.join(destination, "%s_%d%s" % (stem, count, ext)); count += 1
+            if image.packed_file:
+                with open(target, "wb") as file: file.write(bytes(image.packed_file.data))
+            else:
+                shutil.copyfile(bpy.path.abspath(image.filepath), target)
+            image.filepath = target
+            if not image.packed_file: image.pack()
+        except Exception as e:
+            print("Falha ao preservar textura", image.name, e)
     exports = [
         ("model.blend", lambda f: bpy.ops.wm.save_as_mainfile(filepath=f, copy=True)),
         ("model.glb", lambda f: bpy.ops.export_scene.gltf(filepath=f, export_format="GLB", export_animations=True)),
-        ("model.fbx", lambda f: bpy.ops.export_scene.fbx(filepath=f, bake_anim=True)),
-        ("model.obj", lambda f: bpy.ops.wm.obj_export(filepath=f)),
+        ("model.fbx", lambda f: bpy.ops.export_scene.fbx(filepath=f, bake_anim=True, path_mode="COPY", embed_textures=True)),
+        ("model.obj", lambda f: bpy.ops.wm.obj_export(filepath=f, export_materials=True, path_mode="RELATIVE")),
     ]
     for name, fn in exports:
         try:
             fn(os.path.join(out, name)); result["files"].append(name)
         except Exception as e:
             print("Falha ao exportar", name, e)
+    for root, dirs, files in os.walk(out):
+        for name in sorted(files):
+            relative = os.path.relpath(os.path.join(root, name), out).replace(os.sep, "/")
+            if relative not in result["files"] and (relative == "model.mtl" or relative.startswith("textures/")):
+                result["files"].append(relative)
 except Exception:
     result["ok"] = False
     result["error"] = (result["error"] or "") + traceback.format_exc()
