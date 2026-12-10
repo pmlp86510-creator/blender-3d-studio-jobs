@@ -1,0 +1,1 @@
+{"ok": true, "error": null, "objects": [{"name": "CACHORRO - MALHA UNICA", "type": "MESH"}, {"name": "ARMATURE - caminhada", "type": "ARMATURE"}, {"name": "Luz principal", "type": "LIGHT"}, {"name": "Luz de recorte", "type": "LIGHT"}, {"name": "Camera", "type": "CAMERA"}], "frames": [1, 24], "files": ["model.blend", "model.glb", "model.fbx", "model.obj"]}
