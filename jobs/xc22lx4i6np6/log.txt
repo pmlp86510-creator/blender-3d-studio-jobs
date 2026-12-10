@@ -1,0 +1,119 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 5 | Changed 5 | Failed 0
+21:18:25 | INFO: Starting glTF 2.0 export
+21:18:25 | INFO: Extracting primitive: Deck moldado com contorno arredondado
+21:18:25 | INFO: Primitives created: 3
+21:18:25 | INFO: Extracting primitive: Filete claro da madeira
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cube.001
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.001
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.002
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.003
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.004
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere.001
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere.002
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere.003
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere.004
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.005
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.006
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.007
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Torus
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.008
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.009
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Torus.001
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.010
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.011
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.012
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Torus.002
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.013
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.014
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Torus.003
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cube.002
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.015
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere.005
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.016
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.017
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.018
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.019
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere.006
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere.007
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere.008
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Sphere.009
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.020
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.021
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.022
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Torus.004
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.023
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.024
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Torus.005
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.025
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.026
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.027
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Torus.006
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.028
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Cylinder.029
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Extracting primitive: Torus.007
+21:18:25 | INFO: Primitives created: 1
+21:18:25 | INFO: Finished glTF 2.0 export in 0.14676833152770996 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/xc22lx4i6np6/out/model.obj
+Skateboard criado: shape, lixa, arte inferior, trucks, rodas e rolamentos.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/xc22lx4i6np6/out/model.fbx'
+export finished in 0.1960 sec.
+OBJ export of 'model.obj' took 16.55 ms
+
+Blender quit

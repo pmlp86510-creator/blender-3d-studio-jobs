@@ -1,0 +1,72 @@
+# Blender 4.2.3 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl Arte_gráfica_inferior
+Ns 270.399994
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../textures/05_arte_inferior.png
+
+newmtl Aço_escovado_dos_trucks
+Ns 518.400024
+Ka 0.780000 0.780000 0.780000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ../textures/04_metal_escovado.png
+
+newmtl Lixa_preta_granulada
+Ns 10.000005
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../textures/02_lixa_preta.png
+
+newmtl Lâminas_claras_da_madeira
+Ns 462.399994
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../textures/01_madeira_laminada.png
+
+newmtl Metal_escuro
+Ns 490.000000
+Ka 0.780000 0.780000 0.780000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ../textures/04_metal_escovado.png
+
+newmtl Parafusos
+Ns 608.399963
+Ka 0.850000 0.850000 0.850000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ../textures/04_metal_escovado.png
+
+newmtl Vermelho_das_rodas_e_arte
+Ns 518.400024
+Ka 0.080000 0.080000 0.080000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ../textures/03_poliuretano_vermelho.png
