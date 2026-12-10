@@ -1,0 +1,33 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/y4luvhrre522/out/model.blend"
+Info: Total files 0 | Changed 0 | Failed 0
+20:10:22 | INFO: Starting glTF 2.0 export
+20:10:22 | INFO: Extracting primitive: Sphere.032
+20:10:22 | INFO: Primitives created: 1
+20:10:22 | INFO: Extracting primitive: Sphere.033
+20:10:22 | INFO: Primitives created: 1
+20:10:22 | INFO: Extracting primitive: Sphere.034
+20:10:22 | INFO: Primitives created: 1
+20:10:22 | INFO: Extracting primitive: Sphere.035
+20:10:22 | INFO: Primitives created: 1
+20:10:22 | INFO: Extracting primitive: Sphere.036
+20:10:22 | INFO: Primitives created: 1
+20:10:22 | INFO: Extracting primitive: Linha da boca
+20:10:22 | INFO: Primitives created: 1
+20:10:22 | INFO: Extracting primitive: Linha da boca.001
+20:10:22 | INFO: Primitives created: 1
+20:10:22 | INFO: Extracting primitive: Sphere
+20:10:22 | INFO: Primitives created: 1
+20:10:30 | INFO: Finished glTF 2.0 export in 8.622561931610107 s
+Writing to jobs/zsyvqoweecpv/out/model.obj
+CACHORRO MELHORADO: anatomia integrada, detalhes faciais e rig de caminhada.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... 'jobs/zsyvqoweecpv/out/model.fbx'
+(bpy.data.armatures['Armature_Cachorro'], 'POSE')
+export finished in 18.8407 sec.
+OBJ export of 'model.obj' took 90.72 ms
+
+Blender quit
