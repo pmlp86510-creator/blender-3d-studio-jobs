@@ -1,0 +1,18 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+16:31:55 | INFO: Starting glTF 2.0 export
+16:31:55 | INFO: Extracting primitive: Sphere
+16:31:55 | INFO: Primitives created: 1
+16:31:55 | INFO: Extracting primitive: Plane
+16:31:55 | INFO: Primitives created: 1
+16:31:55 | INFO: Finished glTF 2.0 export in 0.009652853012084961 s
+Writing to jobs/zijmfh9lvk06/out/model.obj
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... 'jobs/zijmfh9lvk06/out/model.fbx'
+export finished in 0.0143 sec.
+OBJ export of 'model.obj' took 1.02 ms
+
+Blender quit
