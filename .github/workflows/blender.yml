@@ -1,0 +1,44 @@
+name: Blender
+run-name: Blender ${{ inputs.job }}
+on:
+  workflow_dispatch:
+    inputs:
+      job: { description: "ID do trabalho", required: true }
+      source: { description: "Trabalho anterior para continuar", required: false, default: "" }
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar ID
+        run: |
+          [[ "${{ inputs.job }}" =~ ^[a-z0-9]{12}$ ]] || exit 1
+          [[ -z "${{ inputs.source }}" || "${{ inputs.source }}" =~ ^[a-z0-9]{12}$ ]] || exit 1
+      - uses: actions/cache@v4
+        with: { path: blender, key: blender-4.2.3 }
+      - name: Instalar Blender
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxxf86vm1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null
+          if [ ! -x blender/blender ]; then
+            curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz | tar -xJ
+            mv blender-4.2.3-linux-x64 blender
+          fi
+      - name: Executar no Blender
+        run: |
+          J=jobs/${{ inputs.job }}
+          M=$(ls $J/input.* 2>/dev/null | head -1 || true)
+          S="${{ inputs.source }}"
+          if [ -z "$M" ] && [ -n "$S" ] && [ -f jobs/$S/out/model.blend ]; then M=jobs/$S/out/model.blend; fi
+          timeout 900 blender/blender -b --factory-startup -P runner.py -- "$J" "$J/script.py" "$M" > $J/log.txt 2>&1 || true
+          tail -c 20000 $J/log.txt > $J/log.tmp && mv $J/log.tmp $J/log.txt
+          rm -f $J/out/model.mtl
+          [ -f $J/result.json ] || echo '{"ok": false, "error": "O Blender não terminou.", "objects": [], "files": []}' > $J/result.json
+      - name: Salvar resultado
+        run: |
+          git config user.name "blender-bot"; git config user.email "bot@users.noreply.github.com"
+          git add jobs/${{ inputs.job }}
+          git commit -qm "Resultado ${{ inputs.job }}"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 10 + 2)); done; exit 1
