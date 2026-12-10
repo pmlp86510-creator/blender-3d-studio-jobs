@@ -20,6 +20,15 @@ def import_model(p):
         elif ext == ".obj": bpy.ops.wm.obj_import(filepath=p)
         else: raise ValueError("Formato não suportado: " + ext)
 
+def export_obj(filepath, image_paths):
+    # OBJ's exporter reads the packed-file path rather than image.filepath.
+    # BLEND/GLB/FBX have already been saved with packed textures at this point.
+    for image, path in image_paths:
+        if image.packed_file:
+            image.unpack(method="USE_ORIGINAL")
+        image.filepath = path
+    bpy.ops.wm.obj_export(filepath=filepath, export_materials=True, path_mode="RELATIVE")
+
 try:
     if model_path:
         import_model(model_path)
@@ -35,6 +44,7 @@ try:
     result["frames"] = [sc.frame_start, sc.frame_end]
     result["objects"] = [{"name": o.name, "type": o.type} for o in sc.objects]
     # Put used images beside OBJ/MTL and pack them into BLEND for future revisions.
+    image_paths = []
     for image in bpy.data.images:
         if image.source != "FILE" or not image.has_data:
             continue
@@ -54,13 +64,14 @@ try:
                 shutil.copyfile(bpy.path.abspath(image.filepath), target)
             image.filepath = target
             if not image.packed_file: image.pack()
+            image_paths.append((image, target))
         except Exception as e:
             print("Falha ao preservar textura", image.name, e)
     exports = [
         ("model.blend", lambda f: bpy.ops.wm.save_as_mainfile(filepath=f, copy=True)),
         ("model.glb", lambda f: bpy.ops.export_scene.gltf(filepath=f, export_format="GLB", export_animations=True)),
         ("model.fbx", lambda f: bpy.ops.export_scene.fbx(filepath=f, bake_anim=True, path_mode="COPY", embed_textures=True)),
-        ("model.obj", lambda f: bpy.ops.wm.obj_export(filepath=f, export_materials=True, path_mode="RELATIVE")),
+        ("model.obj", lambda f: export_obj(f, image_paths)),
     ]
     for name, fn in exports:
         try:
