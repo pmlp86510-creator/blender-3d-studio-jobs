@@ -1,0 +1,29 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/i8m23116a0ki/out/model.blend"
+ERROR: Image "" not available. Keeping packed image
+Info: Total files 1 | Changed 0 | Failed 0
+19:57:40 | INFO: Starting glTF 2.0 export
+19:57:40 | INFO: Extracting primitive: Sphere.001
+19:57:40 | INFO: Primitives created: 1
+19:57:40 | INFO: Extracting primitive: Canal circular central - curva
+19:57:40 | INFO: Primitives created: 1
+19:57:40 | INFO: Extracting primitive: Canal longitudinal A - curva
+19:57:40 | INFO: Primitives created: 1
+19:57:40 | INFO: Extracting primitive: Canal longitudinal B - curva
+19:57:40 | INFO: Primitives created: 1
+19:57:40 | INFO: Finished glTF 2.0 export in 0.043787479400634766 s
+TEXTURA_BOLA_LARANJA_512
+TEXTURA_BOLA_LARANJA_512.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/i8m23116a0ki/out/TEXTURA_BOLA_LARANJA_512.png
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/szga5u3dc0lx/out/model.obj
+Bola de basquete criada com couro procedural, canais pretos, câmera e iluminação.
+O script não salva nem exporta arquivos automaticamente.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/szga5u3dc0lx/out/model.fbx'
+export finished in 0.0322 sec.
+OBJ export of 'model.obj' took 10.78 ms
+
+Blender quit
