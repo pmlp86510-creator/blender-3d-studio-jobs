@@ -1,0 +1,22 @@
+# Blender 4.2.3 LTS MTL File: 'model.blend'
+# www.blender.org
+
+newmtl Pelagem_|_marrom_chocolate
+Ns 48.400013
+Ka 1.000000 1.000000 1.000000
+Kd 0.105000 0.039000 0.020000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Pelagem_|_áreas_iluminadas
+Ns 48.400013
+Ka 1.000000 1.000000 1.000000
+Kd 0.160000 0.061000 0.029000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
