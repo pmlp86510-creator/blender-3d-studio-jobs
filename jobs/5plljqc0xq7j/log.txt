@@ -1,0 +1,27 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/zr9bgnm5gvjh/out/model.blend"
+Info: Total files 0 | Changed 0 | Failed 0
+16:21:27 | INFO: Starting glTF 2.0 export
+16:21:27 | INFO: Extracting primitive: Cylinder
+16:21:27 | INFO: Primitives created: 1
+16:21:27 | INFO: Extracting primitive: Cylinder.001
+16:21:27 | INFO: Primitives created: 1
+16:21:27 | INFO: Extracting primitive: Cylinder.002
+16:21:27 | INFO: Primitives created: 1
+16:21:27 | INFO: Extracting primitive: Cylinder.003
+16:21:27 | INFO: Primitives created: 1
+16:21:27 | INFO: Extracting primitive: Cylinder.004
+16:21:27 | INFO: Primitives created: 1
+16:21:27 | INFO: Extracting primitive: Cylinder.005
+16:21:27 | INFO: Primitives created: 1
+16:21:27 | INFO: Finished glTF 2.0 export in 0.008649587631225586 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/5plljqc0xq7j/out/model.obj
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/5plljqc0xq7j/out/model.fbx'
+export finished in 0.0080 sec.
+OBJ export of 'model.obj' took 96635 ns
+
+Blender quit
