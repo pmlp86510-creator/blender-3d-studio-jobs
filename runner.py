@@ -7,6 +7,8 @@ os.makedirs(out, exist_ok=True)
 result = {"ok": True, "error": None, "objects": [], "frames": [1, 1], "files": []}
 texture_dir = os.path.join(job_dir, "textures")
 os.makedirs(texture_dir, exist_ok=True)
+sys.path.insert(0, os.path.dirname(os.path.abspath(globals().get("__file__", "runner.py"))))
+import materials as MAT
 textures = {name: os.path.join(texture_dir, name) for name in sorted(os.listdir(texture_dir)) if os.path.isfile(os.path.join(texture_dir, name))}
 
 def import_model(p):
@@ -32,9 +34,10 @@ def export_obj(filepath, image_paths):
 try:
     if model_path:
         import_model(model_path)
+    MAT._bind(textures)
     if script_path and os.path.getsize(script_path) > 0:
         code = open(script_path, encoding="utf-8").read()
-        exec(compile(code, "seu_script.py", "exec"), {"__name__": "__main__", "bpy": bpy, "TEXTURE_DIR": texture_dir, "TEXTURES": textures})
+        exec(compile(code, "seu_script.py", "exec"), {"__name__": "__main__", "bpy": bpy, "TEXTURE_DIR": texture_dir, "TEXTURES": textures, "MAT": MAT})
 except Exception:
     result["ok"] = False
     result["error"] = traceback.format_exc()
