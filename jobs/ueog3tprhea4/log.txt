@@ -1,0 +1,188 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ad92spdyc3jb/out/model.blend"
+ERROR: Image "" not available. Keeping packed image
+Info: Total files 2 | Changed 0 | Failed 0
+20:19:20 | INFO: Starting glTF 2.0 export
+20:19:20 | INFO: Extracting primitive: Sphere.001
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.057
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.058
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.059
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.060
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.061
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.062
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.063
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.064
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.065
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.066
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.067
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.068
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.069
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.070
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.071
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.072
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.073
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.074
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.075
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.076
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.077
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.078
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Linha da boca Curve.001
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.079
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.080
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.081
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.082
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.083
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.084
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.026
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.085
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.027
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.086
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.028
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.087
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.029
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.088
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.030
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.089
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.031
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.090
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.032
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.033
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.091
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.034
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.092
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.035
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.093
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.036
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.094
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.037
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.095
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.038
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.096
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.039
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.097
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.040
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.098
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.041
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.099
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.042
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.043
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.044
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.045
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.100
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.046
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.101
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.047
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.102
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.048
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.049
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.050
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cone.051
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Cauda longa Curve.001
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.103
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.104
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.105
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.106
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.107
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.108
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.109
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.110
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Extracting primitive: Sphere.111
+20:19:20 | INFO: Primitives created: 1
+20:19:20 | INFO: Finished glTF 2.0 export in 0.16963791847229004 s
+PELOS_MARRONS_UV_512
+PELOS_MARRONS_UV_512.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ad92spdyc3jb/out/PELOS_MARRONS_UV_512.png
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ueog3tprhea4/out/model.obj
+Modelo de macaco 3D criado. Script não salva nem exporta arquivos.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ueog3tprhea4/out/model.fbx'
+export finished in 0.2564 sec.
+OBJ export of 'model.obj' took 35.75 ms
+
+Blender quit
