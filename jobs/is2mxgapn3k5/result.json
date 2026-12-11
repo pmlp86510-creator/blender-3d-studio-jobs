@@ -1,0 +1,1 @@
+{"ok": true, "error": null, "objects": [{"name": "Corpo", "type": "MESH"}, {"name": "Bola", "type": "MESH"}], "frames": [1, 250], "files": ["model.blend", "model.glb", "model.fbx", "model.obj", "model.mtl"]}

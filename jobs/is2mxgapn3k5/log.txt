@@ -1,0 +1,31 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Fra:1 Mem:15.00M (Peak 15.00M) | Time:499169:56:43.22 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Corpo
+Fra:1 Mem:15.00M (Peak 15.00M) | Time:499169:56:43.22 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Bola
+Fra:1 Mem:15.10M (Peak 15.10M) | Time:499169:56:43.22 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:15.09M (Peak 15.10M) | Time:499169:56:43.22 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading Corpo_Madeira_cor
+Fra:1 Mem:15.05M (Peak 24.30M) | Time:499169:56:43.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Corpo
+Fra:1 Mem:15.05M (Peak 24.30M) | Time:499169:56:43.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Bola
+Fra:1 Mem:15.11M (Peak 24.30M) | Time:499169:56:43.26 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:15.11M (Peak 24.30M) | Time:499169:56:43.26 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading Bola_Ouro_cor
+Info: Total files 2 | Changed 2 | Failed 0
+17:56:43 | INFO: Starting glTF 2.0 export
+17:56:43 | INFO: Extracting primitive: Cube.001
+17:56:43 | INFO: Primitives created: 2
+17:56:43 | INFO: Extracting primitive: Sphere
+17:56:43 | INFO: Primitives created: 1
+17:56:43 | INFO: Finished glTF 2.0 export in 0.010701179504394531 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/is2mxgapn3k5/out/model.obj
+PRESETS ['borracha', 'cobre', 'concreto', 'cromo', 'madeira', 'marmore', 'metal', 'neon', 'ouro', 'pele', 'plastico', 'tecido', 'vidro']
+Info: No active image found in material "Azul" (1) for object "Corpo"
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+MATS ['Azul', 'Dots Stroke', 'Madeira', 'Material', 'Ouro'] ['Madeira', 'Azul']
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/is2mxgapn3k5/out/model.fbx'
+export finished in 0.0040 sec.
+OBJ export of 'model.obj' took 0.73 ms
+
+Blender quit
