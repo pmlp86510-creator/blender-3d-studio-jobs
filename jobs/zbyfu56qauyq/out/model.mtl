@@ -1,0 +1,22 @@
+# Blender 4.2.3 LTS MTL File: 'model.blend'
+# www.blender.org
+
+newmtl Borracha_preta_dos_canais
+Ns 32.400002
+Ka 1.000000 1.000000 1.000000
+Kd 0.008000 0.006000 0.004000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Couro_laranja_-_textura_granulada
+Ns 102.399994
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.280000 0.280000 0.280000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2

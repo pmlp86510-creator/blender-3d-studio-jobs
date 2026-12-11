@@ -1,0 +1,25 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/yrglqsp35x2z/out/model.blend"
+Info: Total files 23 | Changed 23 | Failed 0
+19:47:44 | INFO: Starting glTF 2.0 export
+19:47:44 | INFO: Extracting primitive: Sphere.061
+19:47:44 | INFO: Primitives created: 1
+19:47:44 | INFO: Extracting primitive: Canal circular central - curva
+19:47:44 | INFO: Primitives created: 1
+19:47:44 | INFO: Extracting primitive: Canal longitudinal A - curva
+19:47:44 | INFO: Primitives created: 1
+19:47:44 | INFO: Extracting primitive: Canal longitudinal B - curva
+19:47:44 | INFO: Primitives created: 1
+19:47:44 | INFO: Finished glTF 2.0 export in 0.021574020385742188 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/zbyfu56qauyq/out/model.obj
+Bola de basquete criada com couro procedural, canais pretos, câmera e iluminação.
+O script não salva nem exporta arquivos automaticamente.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/zbyfu56qauyq/out/model.fbx'
+export finished in 0.0295 sec.
+OBJ export of 'model.obj' took 9.82 ms
+
+Blender quit
