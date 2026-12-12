@@ -1,0 +1,220 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/model.blend"
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+ERROR: Image "" not available. Keeping packed image
+Info: Total files 11 | Changed 0 | Failed 0
+15:23:11 | INFO: Starting glTF 2.0 export
+15:23:11 | INFO: Extracting primitive: Cube
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.038
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.013
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.039
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.040
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.041
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.042
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.043
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.044
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.045
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.046
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.047
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.014
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.015
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.048
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.029
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Torus.001
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.049
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.030
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.031
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.032
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.033
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.034
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.016
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.050
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.035
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.036
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.037
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.038
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.039
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.017
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.051
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.040
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.041
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.042
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.043
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.044
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.018
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.052
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.045
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.046
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.047
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.048
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.049
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.019
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.053
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.054
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.055
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.056
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.057
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.058
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.050
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.051
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.052
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.053
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.059
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.054
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.055
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.056
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cylinder.057
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.060
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.061
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.062
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.063
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.064
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.065
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.066
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.067
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.068
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.069
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.070
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.020
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.021
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.022
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.071
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.023
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.024
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Sphere.025
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.072
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Extracting primitive: Cube.073
+15:23:11 | INFO: Primitives created: 1
+15:23:11 | INFO: Finished glTF 2.0 export in 0.08829760551452637 s
+Amarelo elétrico - imagem
+Amarelo elétrico - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Amarelo elétrico - imagem.png
+Banco preto - imagem
+Banco preto - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Banco preto - imagem.png
+Borracha lateral - imagem
+Borracha lateral - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Borracha lateral - imagem.png
+Borracha preta - imagem
+Borracha preta - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Borracha preta - imagem.png
+Faróis azul neon - imagem
+Faróis azul neon - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Faróis azul neon - imagem.png
+Luzes - imagem
+Luzes - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Luzes - imagem.png
+Metal cromado - imagem
+Metal cromado - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Metal cromado - imagem.png
+Metal grafite - imagem
+Metal grafite - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Metal grafite - imagem.png
+Vermelho brilhante - imagem
+Vermelho brilhante - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Vermelho brilhante - imagem.png
+Vermelho escuro - imagem
+Vermelho escuro - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Vermelho escuro - imagem.png
+Vidro fumê - imagem
+Vidro fumê - imagem.png
+Info: Saved packed file to: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/9a92iaws7vmx/out/Vidro fumê - imagem.png
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/trgi21f53eau/out/model.obj
+Modelo 3D do carro radical criado. Frente do veículo: -Y.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/trgi21f53eau/out/model.fbx'
+export finished in 0.1775 sec.
+OBJ export of 'model.obj' took 11.63 ms
+
+Blender quit

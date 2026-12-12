@@ -1,0 +1,112 @@
+# Blender 4.2.3 LTS MTL File: 'model.blend'
+# www.blender.org
+
+newmtl Amarelo_elétrico.001
+Ns 562.500000
+Ka 0.250000 0.250000 0.250000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd textures/Amarelo elétrico - imagem
+
+newmtl Banco_preto.001
+Ns 202.500000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Banco preto - imagem
+
+newmtl Borracha_lateral.001
+Ns 159.999985
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Borracha lateral - imagem
+
+newmtl Borracha_preta.001
+Ns 78.399986
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/Borracha preta - imagem
+
+newmtl Faróis_azul_neon.001
+Ns 705.600098
+Ka 0.200000 0.200000 0.200000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd textures/Faróis azul neon - imagem
+
+newmtl Luzes.001
+Ns 640.000000
+Ka 0.100000 0.100000 0.100000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd textures/Luzes - imagem
+
+newmtl Metal_cromado.001
+Ns 608.399963
+Ka 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd textures/Metal cromado - imagem
+
+newmtl Metal_grafite.001
+Ns 490.000000
+Ka 0.650000 0.650000 0.650000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd textures/Metal grafite - imagem
+
+newmtl Vermelho_brilhante.001
+Ns 592.899963
+Ka 0.350000 0.350000 0.350000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd textures/Vermelho brilhante - imagem
+
+newmtl Vermelho_escuro.001
+Ns 490.000000
+Ka 0.250000 0.250000 0.250000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd textures/Vermelho escuro - imagem
+
+newmtl Vidro_fumê.001
+Ns 774.400024
+Ka 0.450000 0.450000 0.450000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd textures/Vidro fumê - imagem
