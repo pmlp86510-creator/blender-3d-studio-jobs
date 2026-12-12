@@ -1,0 +1,194 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+17:02:56 | INFO: Starting glTF 2.0 export
+17:02:56 | INFO: Extracting primitive: Sphere
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.001
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.002
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.003
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.004
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.001
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Contorno de porta
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.005
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Contorno de porta.001
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.006
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.002
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Contorno de porta.002
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.007
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Contorno de porta.003
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.008
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.009
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.010
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Reflexo no vidro
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.011
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.012
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Reflexo no vidro.001
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.013
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.014
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Reflexo no vidro.002
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.015
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.016
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Reflexo no vidro.003
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.017
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.018
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Reflexo no vidro.004
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.019
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.020
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Reflexo no vidro.005
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.021
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.022
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.023
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.024
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.003
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.004
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.005
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.006
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.007
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.008
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.009
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.025
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.010
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.011
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.012
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.013
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cube.014
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder.001
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.026
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder.002
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder.003
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder.004
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder.005
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.027
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder.006
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder.007
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Esqui de pouso
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.028
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder.008
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Cylinder.009
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Esqui de pouso.001
+17:02:56 | INFO: Primitives created: 1
+17:02:56 | INFO: Extracting primitive: Sphere.029
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Cylinder.010
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Sphere.030
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Cylinder.011
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Sphere.031
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Sphere.032
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Pa principal grafiteMesh
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Cube.015
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Pa principal grafiteMesh.001
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Cube.016
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Pa principal grafiteMesh.002
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Cube.017
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Pa principal grafiteMesh.003
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Cube.018
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Sphere.033
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Sphere.034
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Sphere.035
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Sphere.036
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Sphere.037
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Cube.019
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Extracting primitive: Cube.020
+17:02:57 | INFO: Primitives created: 1
+17:02:57 | INFO: Finished glTF 2.0 export in 0.13695168495178223 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ko62obfjzwmj/out/model.obj
+TEXTURA AUSENTE: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ko62obfjzwmj/textures/helicopter_red_paint.png | pedido: PBR albedo texture, glossy deep fire-engine red painted helicopter metal, subtle realistic paint variation, seamless, no text, no logos
+TEXTURA AUSENTE: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ko62obfjzwmj/textures/helicopter_white_paint.png | pedido: PBR albedo texture, clean glossy warm white painted helicopter metal, subtle realistic paint variation, seamless, no text, no logos
+TEXTURA AUSENTE: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ko62obfjzwmj/textures/helicopter_dark_metal.png | pedido: PBR albedo texture, charcoal black satin aviation metal, seamless, subtle fine finish, no text, no logos
+TEXTURA AUSENTE: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ko62obfjzwmj/textures/helicopter_blue_glass.png | pedido: PBR albedo texture for stylized reflective deep cyan-blue cockpit glass, smooth blue gradient reflections, seamless, no text
+TEXTURA AUSENTE: /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ko62obfjzwmj/textures/helicopter_yellow.png | pedido: PBR albedo texture, vivid golden yellow painted safety accents, glossy enamel, seamless, no text
+HELICOPTERO CARTOON criado.
+Texturas solicitadas: helicopter_red_paint.png, helicopter_white_paint.png, helicopter_dark_metal.png, helicopter_blue_glass.png, helicopter_yellow.png
+Adicione os PNG/JPG no painel Texturas com os nomes declarados em TEXTURE_REQUESTS.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/ko62obfjzwmj/out/model.fbx'
+export finished in 0.2005 sec.
+OBJ export of 'model.obj' took 18.19 ms
+
+Blender quit
