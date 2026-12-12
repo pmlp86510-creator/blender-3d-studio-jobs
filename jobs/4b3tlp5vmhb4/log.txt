@@ -1,0 +1,278 @@
+3
+Fra:1 Mem:75.40M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDD
+Fra:1 Mem:75.40M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDD_Raio0
+Fra:1 Mem:75.42M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDD_Raio1
+Fra:1 Mem:75.42M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDD_Raio2
+Fra:1 Mem:75.42M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1E
+Fra:1 Mem:75.42M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1E_Aro
+Fra:1 Mem:75.43M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1E_Raio0
+Fra:1 Mem:75.43M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1E_Raio2
+Fra:1 Mem:75.43M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D_Raio3
+Fra:1 Mem:75.43M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1D_Aro
+Fra:1 Mem:75.44M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D_Raio2
+Fra:1 Mem:75.44M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1D_Raio0
+Fra:1 Mem:75.45M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1D_Raio1
+Fra:1 Mem:75.45M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1D_Raio2
+Fra:1 Mem:75.45M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E
+Fra:1 Mem:75.45M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E_Aro
+Fra:1 Mem:75.46M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E_Raio0
+Fra:1 Mem:75.46M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E_Raio1
+Fra:1 Mem:75.46M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D_Raio1
+Fra:1 Mem:75.46M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E_Raio3
+Fra:1 Mem:75.46M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D
+Fra:1 Mem:75.47M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D_Raio0
+Fra:1 Mem:75.48M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:75.48M (Peak 227.77M) | Time:499176:31:28.73 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading RodaT2D_Raio2_Pneu_cor.001
+Fra:1 Mem:75.35M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Corpo
+Fra:1 Mem:75.35M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | FaixaInferior
+Fra:1 Mem:75.37M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_1_0
+Fra:1 Mem:75.38M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_1_1
+Fra:1 Mem:75.38M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_1_2
+Fra:1 Mem:75.38M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_1_4
+Fra:1 Mem:75.38M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_1_5
+Fra:1 Mem:75.38M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_1_0
+Fra:1 Mem:75.38M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_1_1
+Fra:1 Mem:75.38M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_1_2
+Fra:1 Mem:75.38M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_1_3
+Fra:1 Mem:75.39M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_1_4
+Fra:1 Mem:75.39M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_1_5
+Fra:1 Mem:75.39M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_1_6
+Fra:1 Mem:75.39M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_-1_0
+Fra:1 Mem:75.39M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_-1_1
+Fra:1 Mem:75.39M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_-1_2
+Fra:1 Mem:75.39M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_-1_4
+Fra:1 Mem:75.39M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaInf_-1_5
+Fra:1 Mem:75.39M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_-1_0
+Fra:1 Mem:75.40M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_-1_2
+Fra:1 Mem:75.40M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_-1_3
+Fra:1 Mem:75.40M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_-1_4
+Fra:1 Mem:75.40M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | JanelaSup_-1_6
+Fra:1 Mem:75.40M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | ParaBrisaInf
+Fra:1 Mem:75.40M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | ParaBrisaSup
+Fra:1 Mem:75.40M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | VidroTraseiro
+Fra:1 Mem:75.40M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Farol_0.85
+Fra:1 Mem:75.41M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Lanterna_0.85
+Fra:1 Mem:75.41M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Lanterna_-0.85
+Fra:1 Mem:75.41M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | Porta
+Fra:1 Mem:75.41M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDE
+Fra:1 Mem:75.41M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDE_Aro
+Fra:1 Mem:75.43M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDE_Raio0
+Fra:1 Mem:75.42M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDE_Raio2
+Fra:1 Mem:75.43M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDE_Raio3
+Fra:1 Mem:75.43M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDD
+Fra:1 Mem:75.43M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D_Raio3
+Fra:1 Mem:75.44M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDD_Raio0
+Fra:1 Mem:75.44M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D_Raio2
+Fra:1 Mem:75.44M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDD_Raio2
+Fra:1 Mem:75.44M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D_Raio1
+Fra:1 Mem:75.44M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaDD_Raio3
+Fra:1 Mem:75.45M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D_Raio0
+Fra:1 Mem:75.45M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1E_Aro
+Fra:1 Mem:75.45M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D_Aro
+Fra:1 Mem:75.45M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1E_Raio1
+Fra:1 Mem:75.45M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2D
+Fra:1 Mem:75.46M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1E_Raio2
+Fra:1 Mem:75.47M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1D
+Fra:1 Mem:75.47M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E_Raio3
+Fra:1 Mem:75.48M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1D_Aro
+Fra:1 Mem:75.48M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1D_Raio0
+Fra:1 Mem:75.49M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1D_Raio2
+Fra:1 Mem:75.49M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT1D_Raio3
+Fra:1 Mem:75.49M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E
+Fra:1 Mem:75.49M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E_Aro
+Fra:1 Mem:75.50M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E_Raio1
+Fra:1 Mem:75.50M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | RodaT2E_Raio0
+Fra:1 Mem:75.50M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:75.50M (Peak 227.80M) | Time:499176:31:29.81 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading RodaT2D_Raio3_Pneu_cor.001
+Info: Total files 62 | Changed 31 | Failed 0
+00:31:30 | INFO: Starting glTF 2.0 export
+00:31:30 | INFO: Extracting primitive: Cube
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.064
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.065
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.066
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.067
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.068
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.069
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.070
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.071
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.072
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.073
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.074
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.075
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.076
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.077
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.078
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.079
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.080
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.081
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.082
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.083
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.084
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.085
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.086
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.087
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.088
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.089
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.090
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.091
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.092
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.093
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.094
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.095
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.096
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.097
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.098
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.099
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.100
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.012
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.013
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.101
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.102
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.103
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.104
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.014
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.015
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.105
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.106
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.107
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.108
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.016
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.017
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.109
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.110
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.111
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.112
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.018
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.019
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.113
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.114
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.115
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.116
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.020
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.021
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.117
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.118
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.119
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.120
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.022
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cylinder.023
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.121
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.122
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.123
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Extracting primitive: Cube.124
+00:31:31 | INFO: Primitives created: 1
+00:31:31 | INFO: Finished glTF 2.0 export in 0.31924939155578613 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/4b3tlp5vmhb4/out/model.obj
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/4b3tlp5vmhb4/out/model.fbx'
+export finished in 25.8842 sec.
+OBJ export of 'model.obj' took 1.88 ms
+
+Blender quit
