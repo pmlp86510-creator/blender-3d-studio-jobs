@@ -1,0 +1,114 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+19:10:38 | INFO: Starting glTF 2.0 export
+19:10:38 | INFO: Extracting primitive: Sphere
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.001
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.002
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.003
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.004
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.005
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.006
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.007
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.008
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.009
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.010
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.011
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.012
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.013
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.014
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.015
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.016
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.017
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.018
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.019
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Cube.001
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.020
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.021
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.022
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.023
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.024
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.025
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.026
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.027
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.028
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.029
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.030
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.031
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.032
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.033
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.034
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Sphere.035
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Cube.002
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Cube.003
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Cube.004
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | INFO: Extracting primitive: Cube.005
+19:10:38 | INFO: Primitives created: 1
+19:10:38 | WARNING: Multiple rotation mode detected for root
+19:10:38 | WARNING: Multiple rotation mode detected for pelvis
+19:10:38 | WARNING: Multiple rotation mode detected for neck
+19:10:38 | WARNING: Multiple rotation mode detected for hand.L
+19:10:38 | WARNING: Multiple rotation mode detected for hand.R
+19:10:38 | WARNING: Multiple rotation mode detected for root
+19:10:38 | WARNING: Multiple rotation mode detected for pelvis
+19:10:38 | WARNING: Multiple rotation mode detected for neck
+19:10:38 | WARNING: Multiple rotation mode detected for hand.L
+19:10:38 | WARNING: Multiple rotation mode detected for hand.R
+19:10:38 | INFO: Finished glTF 2.0 export in 0.08763909339904785 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/fq1ptqzc72jb/out/model.obj
+TEXTURA EXTERNA AUSENTE: skin_basecolor.png | Envie o PNG/JPG correspondente na área Texturas.
+TEXTURA EXTERNA AUSENTE: gi_basecolor.png | Envie o PNG/JPG correspondente na área Texturas.
+TEXTURA EXTERNA AUSENTE: red_cloth_basecolor.png | Envie o PNG/JPG correspondente na área Texturas.
+TEXTURA EXTERNA AUSENTE: belt_basecolor.png | Envie o PNG/JPG correspondente na área Texturas.
+TEXTURA EXTERNA AUSENTE: hair_basecolor.png | Envie o PNG/JPG correspondente na área Texturas.
+LUTADOR criado. Animação de caminhada: frames 1–24, 24 FPS.
+Envie os PNG/JPG listados em SOLICITAÇÃO DE CRIAÇÃO DAS TEXTURAS.
+A animação alterna as pernas e levanta os pés; use playback em loop.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/fq1ptqzc72jb/out/model.fbx'
+export finished in 0.1054 sec.
+OBJ export of 'model.obj' took 6.90 ms
+
+Blender quit
