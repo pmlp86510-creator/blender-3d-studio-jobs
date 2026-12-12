@@ -1,0 +1,165 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Read blend: "/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/bpgvsn9v87zd/out/model.blend"
+Info: Total files 62 | Changed 31 | Failed 0
+00:44:24 | INFO: Starting glTF 2.0 export
+00:44:24 | INFO: Extracting primitive: Cube
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.064
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.065
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.066
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.067
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.068
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.069
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.070
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.071
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.072
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.073
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.074
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.075
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.076
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.077
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.078
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.079
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.080
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.081
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.082
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.083
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.084
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.085
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.086
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.087
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.088
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.089
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.090
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.091
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.092
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.093
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.094
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.095
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.096
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.097
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.098
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.099
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.100
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.012
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.013
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.101
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.102
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.103
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.104
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.014
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.015
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.105
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.106
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.107
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.108
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.016
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.017
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.109
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.110
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.111
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.112
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.018
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.019
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.113
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.114
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.115
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.116
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.020
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.021
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.117
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.118
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.119
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.120
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.022
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cylinder.023
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.121
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.122
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.123
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Extracting primitive: Cube.124
+00:44:24 | INFO: Primitives created: 1
+00:44:24 | INFO: Finished glTF 2.0 export in 0.1794135570526123 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/bzanl903hhpg/out/model.obj
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/bzanl903hhpg/out/model.fbx'
+WARNING: embedding file /tmp/blender_vpf6DC/Corpo_Lataria_cor.001.png failed ([Errno 2] No such file or directory: '/tmp/blender_vpf6DC/Corpo_Lataria_cor.001.png')
+WARNING: embedding file /tmp/blender_vpf6DC/RodaT2D_Raio3_Pneu_cor.001.png failed ([Errno 2] No such file or directory: '/tmp/blender_vpf6DC/RodaT2D_Raio3_Pneu_cor.001.png')
+export finished in 11.3671 sec.
+OBJ export of 'model.obj' took 1.49 ms
+
+Blender quit
