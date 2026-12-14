@@ -37,6 +37,8 @@ def preserve_media(out):
                 strip.directory = "//media/"
             elif strip.type == "SOUND" and strip.sound:
                 target = copy(strip.sound.filepath)
+                strip.sound.filepath = target
+                strip.sound.pack()
                 strip.sound.filepath = "//media/" + os.path.basename(target)
 
 
