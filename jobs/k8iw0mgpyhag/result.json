@@ -1,0 +1,1 @@
+{"ok": true, "error": null, "objects": [{"name": "Camera", "type": "CAMERA"}, {"name": "Circle", "type": "MESH"}], "frames": [1, 24], "files": ["model.blend", "animation.mp4"]}
