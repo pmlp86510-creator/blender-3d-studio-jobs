@@ -9,6 +9,14 @@ texture_dir = os.path.join(job_dir, "textures")
 os.makedirs(texture_dir, exist_ok=True)
 sys.path.insert(0, os.path.dirname(os.path.abspath(globals().get("__file__", "runner.py"))))
 import materials as MAT
+import video
+config_path = os.path.join(job_dir, "config.json")
+mode = json.load(open(config_path)).get("mode", "3d") if os.path.isfile(config_path) else "3d"
+if mode not in ("3d", "2d"):
+    raise ValueError("Modo inválido")
+media_dir = os.path.join(job_dir, "media")
+os.makedirs(media_dir, exist_ok=True)
+media = {name: os.path.join(media_dir, name) for name in sorted(os.listdir(media_dir)) if os.path.isfile(os.path.join(media_dir, name))}
 textures = {name: os.path.join(texture_dir, name) for name in sorted(os.listdir(texture_dir)) if os.path.isfile(os.path.join(texture_dir, name))}
 
 def import_model(p):
@@ -37,13 +45,18 @@ try:
     MAT._bind(textures)
     if script_path and os.path.getsize(script_path) > 0:
         code = open(script_path, encoding="utf-8").read()
-        exec(compile(code, "seu_script.py", "exec"), {"__name__": "__main__", "bpy": bpy, "TEXTURE_DIR": texture_dir, "TEXTURES": textures, "MAT": MAT})
+        exec(compile(code, "seu_script.py", "exec"), {"__name__": "__main__", "bpy": bpy, "TEXTURE_DIR": texture_dir, "TEXTURES": textures, "MAT": MAT, "MEDIA_DIR": media_dir, "MEDIA": media})
 except Exception:
     result["ok"] = False
     result["error"] = traceback.format_exc()
 
 try:
     sc = bpy.context.scene
+    if mode == "2d":
+        video.configure(sc, out)
+        video.preserve_media(out)
+        # Pack supported resources; VSE strips also retain original media paths.
+        bpy.ops.file.pack_all()
     result["frames"] = [sc.frame_start, sc.frame_end]
     result["objects"] = [{"name": o.name, "type": o.type} for o in sc.objects]
     # Put used images beside OBJ/MTL and pack them into BLEND for future revisions.
@@ -76,6 +89,8 @@ try:
         ("model.fbx", lambda f: bpy.ops.export_scene.fbx(filepath=f, bake_anim=True, path_mode="COPY", embed_textures=True)),
         ("model.obj", lambda f: export_obj(f, image_paths)),
     ]
+    if mode == "2d":
+        exports = exports[:1]
     for name, fn in exports:
         try:
             fn(os.path.join(out, name)); result["files"].append(name)
@@ -84,8 +99,10 @@ try:
     for root, dirs, files in os.walk(out):
         for name in sorted(files):
             relative = os.path.relpath(os.path.join(root, name), out).replace(os.sep, "/")
-            if relative not in result["files"] and (relative == "model.mtl" or relative.startswith("textures/")):
+            if relative not in result["files"] and (relative == "model.mtl" or relative.startswith(("textures/", "media/"))):
                 result["files"].append(relative)
+    if mode == "2d" and result["ok"]:
+        result["files"].append(video.render(sc, out))
 except Exception:
     result["ok"] = False
     result["error"] = (result["error"] or "") + traceback.format_exc()
