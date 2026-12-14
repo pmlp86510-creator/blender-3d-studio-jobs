@@ -1,0 +1,165 @@
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Fra:1 Mem:68.33M (Peak 68.33M) | Time:00:14.56 | Rendering 1 / 64 samples
+Fra:1 Mem:68.34M (Peak 68.34M) | Time:00:29.71 | Rendering 25 / 64 samples
+Fra:1 Mem:68.34M (Peak 68.34M) | Time:00:44.25 | Rendering 50 / 64 samples
+Fra:1 Mem:68.34M (Peak 68.34M) | Time:00:52.33 | Rendering 64 / 64 samples
+Append frame 1
+Time: 00:52.41 (Saving: 00:00.07)
+
+Fra:2 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:2 Mem:68.34M (Peak 82.40M) | Time:00:15.09 | Rendering 25 / 64 samples
+Fra:2 Mem:68.34M (Peak 82.40M) | Time:00:29.46 | Rendering 50 / 64 samples
+Fra:2 Mem:68.34M (Peak 82.40M) | Time:00:37.52 | Rendering 64 / 64 samples
+Append frame 2
+Time: 00:37.59 (Saving: 00:00.05)
+
+Fra:3 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:3 Mem:68.34M (Peak 82.40M) | Time:00:15.08 | Rendering 25 / 64 samples
+Fra:3 Mem:68.34M (Peak 82.40M) | Time:00:29.38 | Rendering 50 / 64 samples
+Fra:3 Mem:68.34M (Peak 82.40M) | Time:00:37.41 | Rendering 64 / 64 samples
+Append frame 3
+Time: 00:37.49 (Saving: 00:00.05)
+
+Fra:4 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:4 Mem:68.34M (Peak 82.40M) | Time:00:15.04 | Rendering 25 / 64 samples
+Fra:4 Mem:68.34M (Peak 82.40M) | Time:00:29.43 | Rendering 50 / 64 samples
+Fra:4 Mem:68.34M (Peak 82.40M) | Time:00:37.50 | Rendering 64 / 64 samples
+Append frame 4
+Time: 00:37.57 (Saving: 00:00.05)
+
+Fra:5 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:5 Mem:68.34M (Peak 82.40M) | Time:00:15.01 | Rendering 25 / 64 samples
+Fra:5 Mem:68.34M (Peak 82.40M) | Time:00:29.22 | Rendering 50 / 64 samples
+Fra:5 Mem:68.34M (Peak 82.40M) | Time:00:37.17 | Rendering 64 / 64 samples
+Append frame 5
+Time: 00:37.24 (Saving: 00:00.05)
+
+Fra:6 Mem:68.34M (Peak 82.40M) | Time:00:01.25 | Rendering 1 / 64 samples
+Fra:6 Mem:68.34M (Peak 82.40M) | Time:00:14.98 | Rendering 25 / 64 samples
+Fra:6 Mem:68.34M (Peak 82.40M) | Time:00:29.27 | Rendering 50 / 64 samples
+Fra:6 Mem:68.34M (Peak 82.40M) | Time:00:37.29 | Rendering 64 / 64 samples
+Append frame 6
+Time: 00:37.36 (Saving: 00:00.05)
+
+Fra:7 Mem:68.34M (Peak 82.40M) | Time:00:01.27 | Rendering 1 / 64 samples
+Fra:7 Mem:68.34M (Peak 82.40M) | Time:00:14.86 | Rendering 25 / 64 samples
+Fra:7 Mem:68.34M (Peak 82.40M) | Time:00:29.04 | Rendering 50 / 64 samples
+Fra:7 Mem:68.34M (Peak 82.40M) | Time:00:37.02 | Rendering 64 / 64 samples
+Append frame 7
+Time: 00:37.09 (Saving: 00:00.05)
+
+Fra:8 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:8 Mem:68.34M (Peak 82.40M) | Time:00:14.94 | Rendering 25 / 64 samples
+Fra:8 Mem:68.34M (Peak 82.40M) | Time:00:29.09 | Rendering 50 / 64 samples
+Fra:8 Mem:68.34M (Peak 82.40M) | Time:00:37.05 | Rendering 64 / 64 samples
+Append frame 8
+Time: 00:37.11 (Saving: 00:00.05)
+
+Fra:9 Mem:68.34M (Peak 82.40M) | Time:00:01.25 | Rendering 1 / 64 samples
+Fra:9 Mem:68.34M (Peak 82.40M) | Time:00:14.93 | Rendering 25 / 64 samples
+Fra:9 Mem:68.34M (Peak 82.40M) | Time:00:29.11 | Rendering 50 / 64 samples
+Fra:9 Mem:68.34M (Peak 82.40M) | Time:00:37.08 | Rendering 64 / 64 samples
+Append frame 9
+Time: 00:37.15 (Saving: 00:00.05)
+
+Fra:10 Mem:68.34M (Peak 82.40M) | Time:00:01.27 | Rendering 1 / 64 samples
+Fra:10 Mem:68.34M (Peak 82.40M) | Time:00:14.91 | Rendering 25 / 64 samples
+Fra:10 Mem:68.34M (Peak 82.40M) | Time:00:29.21 | Rendering 50 / 64 samples
+Fra:10 Mem:68.34M (Peak 82.40M) | Time:00:37.21 | Rendering 64 / 64 samples
+Append frame 10
+Time: 00:37.28 (Saving: 00:00.05)
+
+Fra:11 Mem:68.34M (Peak 82.40M) | Time:00:01.25 | Rendering 1 / 64 samples
+Fra:11 Mem:68.34M (Peak 82.40M) | Time:00:15.00 | Rendering 25 / 64 samples
+Fra:11 Mem:68.34M (Peak 82.40M) | Time:00:29.34 | Rendering 50 / 64 samples
+Fra:11 Mem:68.34M (Peak 82.40M) | Time:00:37.37 | Rendering 64 / 64 samples
+Append frame 11
+Time: 00:37.44 (Saving: 00:00.05)
+
+Fra:12 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:12 Mem:68.34M (Peak 82.40M) | Time:00:15.11 | Rendering 25 / 64 samples
+Fra:12 Mem:68.34M (Peak 82.40M) | Time:00:29.58 | Rendering 50 / 64 samples
+Fra:12 Mem:68.34M (Peak 82.40M) | Time:00:37.64 | Rendering 64 / 64 samples
+Append frame 12
+Time: 00:37.71 (Saving: 00:00.05)
+
+Fra:13 Mem:68.34M (Peak 82.40M) | Time:00:01.25 | Rendering 1 / 64 samples
+Fra:13 Mem:68.34M (Peak 82.40M) | Time:00:14.95 | Rendering 25 / 64 samples
+Fra:13 Mem:68.34M (Peak 82.40M) | Time:00:29.13 | Rendering 50 / 64 samples
+Fra:13 Mem:68.34M (Peak 82.40M) | Time:00:37.07 | Rendering 64 / 64 samples
+Append frame 13
+Time: 00:37.13 (Saving: 00:00.05)
+
+Fra:14 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:14 Mem:68.34M (Peak 82.40M) | Time:00:14.93 | Rendering 25 / 64 samples
+Fra:14 Mem:68.34M (Peak 82.40M) | Time:00:29.31 | Rendering 50 / 64 samples
+Fra:14 Mem:68.34M (Peak 82.40M) | Time:00:37.35 | Rendering 64 / 64 samples
+Append frame 14
+Time: 00:37.42 (Saving: 00:00.05)
+
+Fra:15 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:15 Mem:68.34M (Peak 82.40M) | Time:00:15.11 | Rendering 25 / 64 samples
+Fra:15 Mem:68.34M (Peak 82.40M) | Time:00:29.50 | Rendering 50 / 64 samples
+Fra:15 Mem:68.34M (Peak 82.40M) | Time:00:37.60 | Rendering 64 / 64 samples
+Append frame 15
+Time: 00:37.67 (Saving: 00:00.05)
+
+Fra:16 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:16 Mem:68.34M (Peak 82.40M) | Time:00:15.16 | Rendering 25 / 64 samples
+Fra:16 Mem:68.34M (Peak 82.40M) | Time:00:29.60 | Rendering 50 / 64 samples
+Fra:16 Mem:68.34M (Peak 82.40M) | Time:00:37.67 | Rendering 64 / 64 samples
+Append frame 16
+Time: 00:37.74 (Saving: 00:00.05)
+
+Fra:17 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:17 Mem:68.34M (Peak 82.40M) | Time:00:15.11 | Rendering 25 / 64 samples
+Fra:17 Mem:68.34M (Peak 82.40M) | Time:00:29.55 | Rendering 50 / 64 samples
+Fra:17 Mem:68.34M (Peak 82.40M) | Time:00:37.61 | Rendering 64 / 64 samples
+Append frame 17
+Time: 00:37.68 (Saving: 00:00.05)
+
+Fra:18 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:18 Mem:68.34M (Peak 82.40M) | Time:00:15.06 | Rendering 25 / 64 samples
+Fra:18 Mem:68.34M (Peak 82.40M) | Time:00:29.42 | Rendering 50 / 64 samples
+Fra:18 Mem:68.34M (Peak 82.40M) | Time:00:37.42 | Rendering 64 / 64 samples
+Append frame 18
+Time: 00:37.49 (Saving: 00:00.05)
+
+Fra:19 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:19 Mem:68.34M (Peak 82.40M) | Time:00:15.00 | Rendering 25 / 64 samples
+Fra:19 Mem:68.34M (Peak 82.40M) | Time:00:29.35 | Rendering 50 / 64 samples
+Fra:19 Mem:68.34M (Peak 82.40M) | Time:00:37.40 | Rendering 64 / 64 samples
+Append frame 19
+Time: 00:37.47 (Saving: 00:00.05)
+
+Fra:20 Mem:68.34M (Peak 82.40M) | Time:00:01.27 | Rendering 1 / 64 samples
+Fra:20 Mem:68.34M (Peak 82.40M) | Time:00:14.92 | Rendering 25 / 64 samples
+Fra:20 Mem:68.34M (Peak 82.40M) | Time:00:29.14 | Rendering 50 / 64 samples
+Fra:20 Mem:68.34M (Peak 82.40M) | Time:00:37.15 | Rendering 64 / 64 samples
+Append frame 20
+Time: 00:37.22 (Saving: 00:00.05)
+
+Fra:21 Mem:68.34M (Peak 82.40M) | Time:00:01.25 | Rendering 1 / 64 samples
+Fra:21 Mem:68.34M (Peak 82.40M) | Time:00:14.94 | Rendering 25 / 64 samples
+Fra:21 Mem:68.34M (Peak 82.40M) | Time:00:29.19 | Rendering 50 / 64 samples
+Fra:21 Mem:68.34M (Peak 82.40M) | Time:00:37.21 | Rendering 64 / 64 samples
+Append frame 21
+Time: 00:37.28 (Saving: 00:00.05)
+
+Fra:22 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:22 Mem:68.34M (Peak 82.40M) | Time:00:15.05 | Rendering 25 / 64 samples
+Fra:22 Mem:68.34M (Peak 82.40M) | Time:00:29.43 | Rendering 50 / 64 samples
+Fra:22 Mem:68.34M (Peak 82.40M) | Time:00:37.38 | Rendering 64 / 64 samples
+Append frame 22
+Time: 00:37.45 (Saving: 00:00.05)
+
+Fra:23 Mem:68.34M (Peak 82.40M) | Time:00:01.25 | Rendering 1 / 64 samples
+Fra:23 Mem:68.34M (Peak 82.40M) | Time:00:14.97 | Rendering 25 / 64 samples
+Fra:23 Mem:68.34M (Peak 82.40M) | Time:00:29.32 | Rendering 50 / 64 samples
+Fra:23 Mem:68.34M (Peak 82.40M) | Time:00:37.31 | Rendering 64 / 64 samples
+Append frame 23
+Time: 00:37.39 (Saving: 00:00.06)
+
+Fra:24 Mem:68.34M (Peak 82.40M) | Time:00:01.26 | Rendering 1 / 64 samples
+Fra:24 Mem:68.34M (Peak 82.40M) | Time:00:15.05 | Rendering 25 / 64 samples
