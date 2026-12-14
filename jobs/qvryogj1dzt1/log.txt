@@ -1,0 +1,17 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+03:45:51 | INFO: Starting glTF 2.0 export
+03:45:51 | INFO: Extracting primitive: Sphere
+03:45:51 | INFO: Primitives created: 1
+03:45:51 | INFO: Finished glTF 2.0 export in 0.011218786239624023 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/qvryogj1dzt1/out/model.obj
+Macaco estilizado criado!
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/qvryogj1dzt1/out/model.fbx'
+export finished in 0.0106 sec.
+OBJ export of 'model.obj' took 5.31 ms
+
+Blender quit
