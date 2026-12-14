@@ -1,5 +1,5 @@
 # Executado DENTRO do Blender: blender -b -P runner.py -- <job_dir> <script> <model_or_empty>
-import bpy, sys, os, json, traceback, shutil
+import bpy, sys, os, json, traceback, shutil, ast
 argv = sys.argv[sys.argv.index("--") + 1:]
 job_dir, script_path, model_path = os.path.abspath(argv[0]), os.path.abspath(argv[1]), (os.path.abspath(argv[2]) if len(argv) > 2 and argv[2] else "")
 out = os.path.join(job_dir, "out")
@@ -31,6 +31,14 @@ def import_model(p):
         elif ext == ".obj": bpy.ops.wm.obj_import(filepath=p)
         else: raise ValueError("Formato não suportado: " + ext)
 
+def compile_script(code):
+    # Blender 4.2 renamed Eevee; keep older generated scripts executable.
+    tree = ast.parse(code)
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and node.value == "BLENDER_EEVEE":
+            node.value = "BLENDER_EEVEE_NEXT"
+    return compile(tree, "seu_script.py", "exec")
+
 def export_obj(filepath, image_paths):
     # OBJ's exporter reads the packed-file path rather than image.filepath.
     # BLEND/GLB/FBX have already been saved with packed textures at this point.
@@ -46,7 +54,7 @@ try:
     MAT._bind(textures)
     if script_path and os.path.getsize(script_path) > 0:
         code = open(script_path, encoding="utf-8").read()
-        exec(compile(code, "seu_script.py", "exec"), {"__name__": "__main__", "bpy": bpy, "TEXTURE_DIR": texture_dir, "TEXTURES": textures, "MAT": MAT, "MEDIA_DIR": media_dir, "MEDIA": media})
+        exec(compile_script(code), {"__name__": "__main__", "bpy": bpy, "TEXTURE_DIR": texture_dir, "TEXTURES": textures, "MAT": MAT, "MEDIA_DIR": media_dir, "MEDIA": media})
 except Exception:
     result["ok"] = False
     result["error"] = traceback.format_exc()
