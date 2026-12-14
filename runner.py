@@ -84,7 +84,7 @@ try:
         except Exception as e:
             print("Falha ao preservar textura", image.name, e)
     exports = [
-        ("model.blend", lambda f: bpy.ops.wm.save_as_mainfile(filepath=f, copy=True)),
+        ("model.blend", lambda f: bpy.ops.wm.save_as_mainfile(filepath=f, copy=(mode != "2d"), relative_remap=(mode != "2d"))),
         ("model.glb", lambda f: bpy.ops.export_scene.gltf(filepath=f, export_format="GLB", export_animations=True)),
         ("model.fbx", lambda f: bpy.ops.export_scene.fbx(filepath=f, bake_anim=True, path_mode="COPY", embed_textures=True)),
         ("model.obj", lambda f: export_obj(f, image_paths)),
