@@ -18,6 +18,7 @@ media_dir = os.path.join(job_dir, "media")
 os.makedirs(media_dir, exist_ok=True)
 media = {name: os.path.join(media_dir, name) for name in sorted(os.listdir(media_dir)) if os.path.isfile(os.path.join(media_dir, name))}
 textures = {name: os.path.join(texture_dir, name) for name in sorted(os.listdir(texture_dir)) if os.path.isfile(os.path.join(texture_dir, name))}
+textures.update({name: path for name, path in media.items() if os.path.splitext(name)[1].lower() in (".png", ".jpg", ".jpeg")})
 
 def import_model(p):
     ext = os.path.splitext(p)[1].lower()
