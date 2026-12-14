@@ -56,8 +56,6 @@ try:
     if mode == "2d":
         video.configure(sc, out)
         video.preserve_media(out)
-        # Pack supported resources; VSE strips also retain original media paths.
-        bpy.ops.file.pack_all()
     result["frames"] = [sc.frame_start, sc.frame_end]
     result["objects"] = [{"name": o.name, "type": o.type} for o in sc.objects]
     # Put used images beside OBJ/MTL and pack them into BLEND for future revisions.
