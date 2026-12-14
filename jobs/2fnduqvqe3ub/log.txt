@@ -1,0 +1,207 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+20:58:48 | INFO: Starting glTF 2.0 export
+20:58:48 | INFO: Extracting primitive: Sphere
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.001
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.002
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.003
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.004
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.005
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.006
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.007
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.008
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.009
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.010
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.011
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.012
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.013
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Presa superior curva curva
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.014
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.015
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sobrancelha marcada curva
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.016
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.017
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Presa superior curva curva.001
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.001
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.018
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.019
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sobrancelha marcada curva.001
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.020
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.021
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.022
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.002
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.003
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.004
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.005
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.006
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.023
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.007
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.008
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.009
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.010
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.011
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.024
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.025
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.026
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.027
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.028
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.012
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.029
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.013
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.030
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.014
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.031
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.015
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.032
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.033
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.034
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.035
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.036
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.016
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.037
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.017
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.038
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.018
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.039
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.019
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.040
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.041
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.042
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.043
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.044
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.020
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.045
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.021
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.046
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.022
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.047
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.023
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.048
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.049
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.050
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.051
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.052
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.024
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.053
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.025
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.054
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.026
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.055
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.027
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cauda curva
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Sphere.056
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.028
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.029
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.030
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.031
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.032
+20:58:48 | INFO: Primitives created: 1
+20:58:48 | INFO: Extracting primitive: Cone.033
+20:58:48 | INFO: Primitives created: 1
+20:58:49 | INFO: Finished glTF 2.0 export in 0.1594223976135254 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/2fnduqvqe3ub/out/model.obj
+Modelo 3D do tigre-dentes-de-sabre criado.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/2fnduqvqe3ub/out/model.fbx'
+export finished in 0.2063 sec.
+OBJ export of 'model.obj' took 23.42 ms
+
+Blender quit
