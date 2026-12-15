@@ -1,0 +1,61 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+19:17:00 | INFO: Starting glTF 2.0 export
+19:17:00 | INFO: Extracting primitive: Sphere
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.001
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.002
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.003
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.004
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.005
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.006
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.007
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Cone
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Cone.001
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Cone.002
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Cone.003
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.008
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Cylinder
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.009
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Cylinder.001
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.010
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Cylinder.002
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.011
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Cylinder.003
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.012
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Cone.004
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Extracting primitive: Sphere.013
+19:17:00 | INFO: Primitives created: 1
+19:17:00 | INFO: Finished glTF 2.0 export in 0.027094602584838867 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/b9aavt8kfxve/out/model.obj
+Raposa v2 pronta!
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/b9aavt8kfxve/out/model.fbx'
+export finished in 0.0751 sec.
+OBJ export of 'model.obj' took 6.16 ms
+
+Blender quit
