@@ -1,0 +1,1 @@
+{"ok": true, "error": null, "objects": [{"name": "DenteDeSabre", "type": "MESH"}, {"name": "Esqueleto", "type": "ARMATURE"}, {"name": "Sol", "type": "LIGHT"}, {"name": "Camera", "type": "CAMERA"}], "frames": [1, 32], "files": ["model.blend", "model.glb", "model.fbx", "model.obj", "model.mtl"]}

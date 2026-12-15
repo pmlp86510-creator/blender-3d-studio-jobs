@@ -1,0 +1,18 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+00:27:01 | INFO: Starting glTF 2.0 export
+00:27:01 | INFO: Extracting primitive: DenteDeSabre_Malha
+00:27:02 | INFO: Primitives created: 8
+00:27:02 | INFO: Finished glTF 2.0 export in 0.08396005630493164 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/nm7j2hjgsmp0/out/model.obj
+Dente-de-sabre criado com animacao 'Andar' (32 quadros em loop).
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/nm7j2hjgsmp0/out/model.fbx'
+(bpy.data.armatures['Esqueleto_Dados'], 'POSE')
+export finished in 0.1158 sec.
+OBJ export of 'model.obj' took 10.74 ms
+
+Blender quit
