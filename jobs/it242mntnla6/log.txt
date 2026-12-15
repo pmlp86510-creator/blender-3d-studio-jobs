@@ -1,0 +1,161 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Info: Total files 0 | Changed 0 | Failed 0
+13:46:50 | INFO: Starting glTF 2.0 export
+13:46:50 | INFO: Extracting primitive: Sphere
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.001
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.002
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.003
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.004
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.005
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.006
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.007
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Cone
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Cone.001
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Cone.002
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Cone.003
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.008
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.009
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.010
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.011
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.012
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.013
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.014
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Linha da boca
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sorriso
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sorriso.001
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Bigode
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Bigode.001
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Bigode.002
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Bigode.003
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Bigode.004
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Bigode.005
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.015
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.016
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.017
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.001
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.002
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.018
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.019
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.020
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.003
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.004
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.005
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.021
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.022
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.023
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.006
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.007
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.008
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.024
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.025
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.026
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.009
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.010
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Divisão dos dedos.011
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Cauda
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Lis tra do corpo
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Lis tra do corpo.001
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Lis tra do corpo.002
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Lis tra do corpo.003
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Lis tra do corpo.004
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Lis tra do corpo.005
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Lis tra do corpo.006
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Lis tra do corpo.007
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Listra da testa
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Listra da testa.001
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Listra da testa.002
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.027
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.028
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.029
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.030
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.031
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.032
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.033
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Sphere.034
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Extracting primitive: Plane
+13:46:50 | INFO: Primitives created: 1
+13:46:50 | INFO: Finished glTF 2.0 export in 0.1548922061920166 s
+Writing to /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/it242mntnla6/out/model.obj
+Modelo de gato criado. Gire a viewport para inspecionar todos os lados.
+Info: Saved "model.blend"
+INFO Draco mesh compression is available, use library at /home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/blender/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+
+
+FBX export starting... '/home/runner/work/blender-3d-studio-jobs/blender-3d-studio-jobs/jobs/it242mntnla6/out/model.fbx'
+export finished in 0.1796 sec.
+OBJ export of 'model.obj' took 31.80 ms
+
+Blender quit
